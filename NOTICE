@@ -1,0 +1,11 @@
+s32k1-coremark-port
+Copyright 2026 Max97k
+
+This repository includes EEMBC CoreMark 1.0 source files
+(Copyright 2018 Embedded Microprocessor Benchmark Consortium (EEMBC),
+licensed under the Apache License, Version 2.0).
+
+NXP S32K1 Real-Time Drivers (RTD) startup code, linker scripts, and MEX-generated
+board configuration files (Project_Settings/Startup_Code/, Project_Settings/Linker_Files/,
+board/Port_Ci_Port_Ip_Cfg.*) are intentionally excluded under NXP proprietary license terms
+and must be generated locally in NXP S32 Design Studio.
